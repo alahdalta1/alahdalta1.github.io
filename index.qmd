@@ -23,16 +23,20 @@ Epidemiologist & Data Scientist
 :::
 
 ::: {.bio}
-I work at the intersection of spatial epidemiology, Bayesian modeling, and
-health data science — building reproducible analyses that turn large, messy
-population and environmental data into evidence people can act on. My methods
-span R-INLA spatiotemporal models, Mendelian randomization, and NLP on
-geotagged data.
+I'm an epidemiologist and health data scientist at Heidelberg University
+Hospital, working on causal inference from observational data and Bayesian
+spatiotemporal modeling. My doctoral work built and operated an end-to-end NLP
+pipeline over 462 million geotagged records across eleven European countries,
+modeling population negative sentiment against environmental stressors in
+R-INLA. I also work in Mendelian randomization — separating causal effects from
+socioeconomic confounding. Dissertation submitted to the Faculty of Medicine,
+Heidelberg University; defense expected autumn 2026.
 :::
 
 ::: {.hero-cta}
 [Publications](publications.qmd){.btn-primary-grad}
 [View GitHub](https://github.com/alahdalta1){.btn-ghost}
+[ORCID](https://orcid.org/0000-0001-6693-4525){.btn-ghost}
 :::
 :::
 
@@ -43,19 +47,19 @@ geotagged data.
 
 ::: {.stats}
 ::: {.stat}
-[32+]{.num}
+[34]{.num}
 
-[Publications]{.lbl}
+[Publications (PubMed-indexed)]{.lbl}
 :::
 ::: {.stat}
-[10,000+]{.num}
+[6]{.num}
 
-[Citations]{.lbl}
+[First-author papers]{.lbl}
 :::
 ::: {.stat}
-[Q1]{.num}
+[462M]{.num}
 
-[Lancet · Cell Press]{.lbl}
+[European cohort records]{.lbl}
 :::
 :::
 

@@ -7,12 +7,28 @@ page-layout: full
 ## First-author
 
 ::: {.pub}
+[ACER]{.badge .other}
+
+::: {}
+### Deciphering the relationship between alcohol consumption, oropharyngeal cancers, and socioeconomic determinants
+::: {.venue}
+Alcohol: Clinical and Experimental Research · [2026]{.yr}
+:::
+::: {.tags}
+[Oropharyngeal cancer]{.tag}
+[Alcohol]{.tag}
+[Socioeconomic determinants]{.tag}
+:::
+:::
+:::
+
+::: {.pub}
 [iScience]{.badge .iscience}
 
 ::: {}
-### The association of climate-induced stressors on risk of negative sentiment: an analysis from 462 million geotagged tweets in Europe
+### The association of climate-induced stressors on risk of negative sentiment: 462 million geotagged tweets in Europe
 ::: {.venue}
-iScience (Cell Press) · [2025]{.yr} · 28(12)
+iScience (Cell Press) · [2025]{.yr}
 :::
 ::: {.tags}
 [R-INLA / BYM2]{.tag}
@@ -27,9 +43,9 @@ iScience (Cell Press) · [2025]{.yr} · 28(12)
 [iScience]{.badge .iscience}
 
 ::: {}
-### The impact of climatic factors on negative sentiments: an analysis of human expressions from X platform in Germany
+### The impact of climatic factors on negative sentiments: X platform in Germany
 ::: {.venue}
-iScience (Cell Press) · [2025]{.yr} · 28(3)
+iScience (Cell Press) · [2025]{.yr}
 :::
 ::: {.tags}
 [R-INLA]{.tag}
@@ -40,21 +56,22 @@ iScience (Cell Press) · [2025]{.yr} · 28(3)
 :::
 
 ::: {.pub}
-[Protocol]{.badge .other}
+[Cell Press]{.badge .iscience}
 
 ::: {}
-### Protocol for analyzing spatiotemporal associations between climate-induced stressors and negative sentiment from geotagged social media data
+### Protocol for spatiotemporal analysis of climate-induced negative sentiment in social media
 ::: {.venue}
-STAR Protocols · [2026]{.yr}
+STAR Protocols (Cell Press) · [2026]{.yr}
 :::
 ::: {.tags}
 [Reproducible workflow]{.tag}
 [R + Python]{.tag}
+[Spatiotemporal]{.tag}
 :::
 :::
 :::
 
-## Co-authored
+## Selected co-authored
 
 ::: {.pub}
 [Lancet]{.badge .lancet}
@@ -66,6 +83,7 @@ The Lancet Planetary Health · [2025]{.yr}
 :::
 ::: {.tags}
 [Climate–health]{.tag}
+[Pandemics]{.tag}
 :::
 :::
 :::
@@ -74,13 +92,58 @@ The Lancet Planetary Health · [2025]{.yr}
 [Lancet]{.badge .lancet}
 
 ::: {}
-### COVID-19 in Afghanistan — epidemiology and early response
+### The first COVID-19 case in Afghanistan acquired from Iran
 ::: {.venue}
-The Lancet Global Health / Lancet Infectious Diseases
+The Lancet Infectious Diseases · [2020]{.yr}
 :::
 ::: {.tags}
-[Infectious disease]{.tag}
+[COVID-19]{.tag}
 [Surveillance]{.tag}
+:::
+:::
+:::
+
+::: {.pub}
+[BMC]{.badge .other}
+
+::: {}
+### Effectiveness of early warning systems in the detection of infectious disease outbreaks: a systematic review
+::: {.venue}
+BMC Public Health · [2022]{.yr}
+:::
+::: {.tags}
+[Outbreak detection]{.tag}
+[Systematic review]{.tag}
+:::
+:::
+:::
+
+::: {.pub}
+[Lancet]{.badge .lancet}
+
+::: {}
+### Global burden of diabetes from 1990 to 2021, with projections to 2050
+::: {.venue}
+The Lancet · [2023]{.yr}
+:::
+::: {.tags}
+[Diabetes]{.tag}
+[Global burden]{.tag}
+:::
+:::
+:::
+
+::: {.pub}
+[J Electrocardiol]{.badge .other}
+
+::: {}
+### Predicting atrial fibrillation after cardiac surgery using a simplified risk index
+::: {.venue}
+Journal of Electrocardiology · [2021]{.yr}
+:::
+::: {.tags}
+[Atrial fibrillation]{.tag}
+[Cardiac surgery]{.tag}
 :::
 :::
 :::

@@ -32,6 +32,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/tareq-al-ahdal-6515a4145/
         aria-label: LinkedIn
+      - text: "ORCID"
+        href: https://orcid.org/0000-0001-6693-4525
+        aria-label: ORCID
   page-footer:
     background: light
     left: "© 2026 Tareq Al-Ahdal"
