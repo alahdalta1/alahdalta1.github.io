@@ -29,8 +29,9 @@ spatiotemporal modeling. My doctoral work built and operated an end-to-end NLP
 pipeline over 462 million geotagged records across eleven European countries,
 modeling population negative sentiment against environmental stressors in
 R-INLA. I also work in Mendelian randomization — separating causal effects from
-socioeconomic confounding. Dissertation submitted to the Faculty of Medicine,
-Heidelberg University; defense expected autumn 2026.
+socioeconomic confounding. Dissertation accepted by the doctoral committee of
+the Faculty of Medicine, Heidelberg University, following revisions; defense
+scheduled for 14 January 2027.
 :::
 
 ::: {.hero-cta}
